@@ -1,0 +1,71 @@
+{
+  "actual_file": "/Users/fenghongyuan/Desktop/CDT501 computer sys/C1_成员6_合并与来源追溯/output/合并资产负债表.csv",
+  "reference_file": "/Users/fenghongyuan/Desktop/CDT501 computer sys/C1_成员6_合并与来源追溯/data/合并参考表.csv",
+  "actual_rows": 104,
+  "reference_rows": 104,
+  "row_count_match": true,
+  "fields": {
+    "项目": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    },
+    "附注": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    },
+    "2024年12月31日": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    },
+    "2023年12月31日": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    },
+    "原始页码": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    },
+    "表格块ID": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    },
+    "块内行号": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    },
+    "金额单位": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    },
+    "币种": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    },
+    "单位依据页码": {
+      "matched": 104,
+      "total": 104,
+      "match_rate": 1.0,
+      "differences": []
+    }
+  },
+  "first_differences": [],
+  "all_fields_match": true
+}

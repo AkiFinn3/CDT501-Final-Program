@@ -1,0 +1,27 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "pdfplumber": "0.11.9",
+    "shared_input": "same PDF-extracted 137 raw rows",
+    "scope": "decision + export only; PDF extraction excluded"
+  },
+  "summary": {
+    "baseline": {
+      "runs": 3,
+      "mean_seconds": 2.8228,
+      "sd_seconds": 0.188,
+      "min_seconds": 2.643,
+      "max_seconds": 3.018,
+      "byte_identical_outputs": true
+    },
+    "proposed": {
+      "runs": 3,
+      "mean_seconds": 2.8057,
+      "sd_seconds": 0.03,
+      "min_seconds": 2.7724,
+      "max_seconds": 2.8305,
+      "byte_identical_outputs": true
+    }
+  }
+}

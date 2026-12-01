@@ -1,0 +1,5 @@
+﻿case,split,left,right,gold,baseline_prediction,baseline_correct,proposed_prediction,proposed_correct,ablation_prediction,ablation_correct,basis
+M1,development,p058_t1,p059_t1,merge,merge,1,merge,1,merge,1,合并资产负债表从第58页继续到第59页
+M2,development,p059_t1,p060_t1,merge,merge,1,merge,1,merge,1,同一合并资产负债表的资产部分延续至负债部分
+M3,heldout_relation,p060_t1,p061_t1,merge,merge,1,merge,1,merge,1,所有者权益部分在第61页结束
+B1,heldout_relation,p061_t1,p061_t2,split,merge,0,split,1,merge,0,第61页出现新标题母公司资产负债表，会计范围改变

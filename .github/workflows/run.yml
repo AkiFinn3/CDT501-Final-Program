@@ -1,0 +1,47 @@
+name: run
+
+on:
+  push:
+  workflow_dispatch:
+  pull_request:
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
+
+      - name: Re-extract source PDF, run all methods, verify report figures
+        run: python run.py
+
+      - name: Show measured metrics
+        run: |
+          python - <<'PY'
+          import json
+          m = json.load(open("results/evaluation/metrics.json", encoding="utf-8"))
+          for tag, v in m["methods"].items():
+              print(f'{tag}: relations {v["pair_accuracy"]["correct"]}/{v["pair_accuracy"]["total"]}, '
+                    f'holdout {v["heldout_pair_accuracy"]["correct"]}/{v["heldout_pair_accuracy"]["total"]}, '
+                    f'wrong-scope rows {v["row_scope_accuracy"]["total"] - v["row_scope_accuracy"]["correct"]}/'
+                    f'{v["row_scope_accuracy"]["total"]}')
+          rc = json.load(open("results/report_consistency.json", encoding="utf-8"))
+          print("report consistency:", "PASS" if rc["passed"] else "FAIL", len(rc["checks"]), "checks")
+          PY
+
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: cdt501-results
+          path: |
+            results/
+            !results/**/__pycache__
+          if-no-files-found: error

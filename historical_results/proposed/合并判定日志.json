@@ -1,0 +1,100 @@
+[
+  {
+    "left": "p058_t1",
+    "right": "p059_t1",
+    "decision": "merge",
+    "rule": "C1_连续性成立",
+    "reason": "无新标题/签字行，页码相邻，4列列义兼容，右片段无表头（继承期间列），左片段末项“结算备付金”不是整表收尾，判为同一报表续表。",
+    "header_action": "inherit",
+    "evidence": {
+      "page_relation": "跨页（58→59）",
+      "gap_titles": [],
+      "signature_lines": [],
+      "title_evidence": "无",
+      "signature_evidence": "无",
+      "left_last_item": "结算备付金",
+      "scope_evidence": "左=合并报表；右=继承",
+      "columns_compatible": true,
+      "column_count": "4→4",
+      "header_evidence": "右片段无表头，按同一报表继承期间列",
+      "unit_evidence": "右片段未重复单位，继承左报表元/人民币",
+      "page_adjacent": true,
+      "left_not_closed": true,
+      "support_count": 4
+    }
+  },
+  {
+    "left": "p059_t1",
+    "right": "p060_t1",
+    "decision": "merge",
+    "rule": "C1_连续性成立",
+    "reason": "无新标题/签字行，页码相邻，4列列义兼容，右片段无表头（继承期间列），左片段末项“向中央银行借款”不是整表收尾，判为同一报表续表。",
+    "header_action": "inherit",
+    "evidence": {
+      "page_relation": "跨页（59→60）",
+      "gap_titles": [],
+      "signature_lines": [],
+      "title_evidence": "无",
+      "signature_evidence": "无",
+      "left_last_item": "向中央银行借款",
+      "scope_evidence": "左=合并报表；右=继承",
+      "columns_compatible": true,
+      "column_count": "4→4",
+      "header_evidence": "右片段无表头，按同一报表继承期间列",
+      "unit_evidence": "右片段未重复单位，继承左报表元/人民币",
+      "page_adjacent": true,
+      "left_not_closed": true,
+      "support_count": 4
+    }
+  },
+  {
+    "left": "p060_t1",
+    "right": "p061_t1",
+    "decision": "merge",
+    "rule": "C1_连续性成立",
+    "reason": "无新标题/签字行，页码相邻，4列列义兼容，右片段无表头（继承期间列），左片段末项“一般风险准备”不是整表收尾，判为同一报表续表。",
+    "header_action": "inherit",
+    "evidence": {
+      "page_relation": "跨页（60→61）",
+      "gap_titles": [],
+      "signature_lines": [],
+      "title_evidence": "无",
+      "signature_evidence": "无",
+      "left_last_item": "一般风险准备",
+      "scope_evidence": "左=合并报表；右=继承",
+      "columns_compatible": true,
+      "column_count": "4→4",
+      "header_evidence": "右片段无表头，按同一报表继承期间列",
+      "unit_evidence": "右片段未重复单位，继承左报表元/人民币",
+      "page_adjacent": true,
+      "left_not_closed": true,
+      "support_count": 4
+    }
+  },
+  {
+    "left": "p061_t1",
+    "right": "p061_t2",
+    "decision": "split",
+    "rule": "B1_新报表标题",
+    "reason": "片段之间出现标题“母公司资产负债表”，会计范围由合并报表变为母公司报表；即使表头和列数相同也必须分开保存。",
+    "header_action": "keep_as_new_header",
+    "evidence": {
+      "page_relation": "同页",
+      "gap_titles": [
+        "母公司资产负债表"
+      ],
+      "signature_lines": [
+        "公司负责人：张德芹 主管会计工作负责人：蒋焰 会计机构负责人：蔡聪应"
+      ],
+      "title_evidence": "发现新标题：母公司资产负债表",
+      "signature_evidence": "发现签字行：公司负责人：张德芹 主管会计工作负责人：蒋焰 会计机构负责人：蔡聪应",
+      "left_last_item": "负债和所有者权益（或股东权益）总计",
+      "scope_evidence": "左=合并报表；右=母公司报表",
+      "columns_compatible": true,
+      "column_count": "4→4",
+      "header_evidence": "右片段重复表头与已确认表头一致，删除重复表头",
+      "unit_evidence": "一致：元/人民币",
+      "boundary": "new_statement_title"
+    }
+  }
+]

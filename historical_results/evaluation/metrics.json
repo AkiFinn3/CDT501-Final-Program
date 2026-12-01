@@ -1,0 +1,176 @@
+{
+  "dataset": {
+    "gold_pair_count": 4,
+    "reference_consolidated_rows": 104,
+    "reference_trace_cells": 416,
+    "raw_fragment_rows": 137,
+    "gold_status": "candidate; member8 independent freeze pending"
+  },
+  "methods": {
+    "baseline": {
+      "pair_accuracy": {
+        "correct": 3,
+        "total": 4
+      },
+      "heldout_pair_accuracy": {
+        "correct": 1,
+        "total": 2
+      },
+      "false_merges": 1,
+      "missed_merges": 0,
+      "row_scope_accuracy": {
+        "correct": 104,
+        "total": 135
+      },
+      "consolidated_output_rows": 135,
+      "expected_consolidated_rows": 104,
+      "reference_row_exact": {
+        "correct": 104,
+        "total": 104
+      },
+      "nonempty_amount_exact": {
+        "correct": 97,
+        "total": 97
+      },
+      "blank_amount_preserved": {
+        "correct": 111,
+        "total": 111
+      },
+      "row_source_completeness": {
+        "correct": 135,
+        "total": 135
+      },
+      "reference_cell_source_completeness": {
+        "correct": 416,
+        "total": 416
+      },
+      "reference_cell_rawtext_and_bbox": {
+        "correct": 416,
+        "total": 416
+      },
+      "reference_cell_rawtext": {
+        "correct": 416,
+        "total": 416
+      },
+      "non_null_ref_bbox_accuracy": {
+        "correct": 401,
+        "total": 401
+      },
+      "intentional_no_bbox_ref_cells": 15,
+      "all_output_bbox_available": {
+        "correct": 519,
+        "total": 540
+      }
+    },
+    "proposed": {
+      "pair_accuracy": {
+        "correct": 4,
+        "total": 4
+      },
+      "heldout_pair_accuracy": {
+        "correct": 2,
+        "total": 2
+      },
+      "false_merges": 0,
+      "missed_merges": 0,
+      "row_scope_accuracy": {
+        "correct": 135,
+        "total": 135
+      },
+      "consolidated_output_rows": 104,
+      "expected_consolidated_rows": 104,
+      "reference_row_exact": {
+        "correct": 104,
+        "total": 104
+      },
+      "nonempty_amount_exact": {
+        "correct": 97,
+        "total": 97
+      },
+      "blank_amount_preserved": {
+        "correct": 111,
+        "total": 111
+      },
+      "row_source_completeness": {
+        "correct": 135,
+        "total": 135
+      },
+      "reference_cell_source_completeness": {
+        "correct": 416,
+        "total": 416
+      },
+      "reference_cell_rawtext_and_bbox": {
+        "correct": 416,
+        "total": 416
+      },
+      "reference_cell_rawtext": {
+        "correct": 416,
+        "total": 416
+      },
+      "non_null_ref_bbox_accuracy": {
+        "correct": 401,
+        "total": 401
+      },
+      "intentional_no_bbox_ref_cells": 15,
+      "all_output_bbox_available": {
+        "correct": 519,
+        "total": 540
+      }
+    },
+    "ablation": {
+      "pair_accuracy": {
+        "correct": 3,
+        "total": 4
+      },
+      "heldout_pair_accuracy": {
+        "correct": 1,
+        "total": 2
+      },
+      "false_merges": 1,
+      "missed_merges": 0,
+      "row_scope_accuracy": {
+        "correct": 104,
+        "total": 135
+      },
+      "consolidated_output_rows": 135,
+      "expected_consolidated_rows": 104,
+      "reference_row_exact": {
+        "correct": 104,
+        "total": 104
+      },
+      "nonempty_amount_exact": {
+        "correct": 97,
+        "total": 97
+      },
+      "blank_amount_preserved": {
+        "correct": 111,
+        "total": 111
+      },
+      "row_source_completeness": {
+        "correct": 135,
+        "total": 135
+      },
+      "reference_cell_source_completeness": {
+        "correct": 416,
+        "total": 416
+      },
+      "reference_cell_rawtext_and_bbox": {
+        "correct": 416,
+        "total": 416
+      },
+      "reference_cell_rawtext": {
+        "correct": 416,
+        "total": 416
+      },
+      "non_null_ref_bbox_accuracy": {
+        "correct": 401,
+        "total": 401
+      },
+      "intentional_no_bbox_ref_cells": 15,
+      "all_output_bbox_available": {
+        "correct": 519,
+        "total": 540
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+﻿CDT501 最终整合程序（已从原始 PDF 实际重跑）
+
+一、结论
+这些材料中已有可连接全流程的成员7评估程序。本包以该程序为主体，保留成员5提取、成员6合并与导出，采用成员8证据包中的成员4基线版本，并补充中文启动入口与报告数据自动核对。不是重新编造数据或为了匹配指标修改预测。
+
+二、运行
+需要 Python 3.11+，核心依赖 pdfplumber==0.11.9。
+1. 将整个压缩包解压到一个文件夹。
+2. 双击“一键运行.bat”。启动脚本寻找已安装且具有该依赖的 Python，也支持本机 Codex 附带运行环境。
+3. 如提示缺少依赖，在本目录终端运行：
+   python -m pip install -r requirements.txt
+   python run.py
+本包不内置独立 Python 解释器，不是免安装 EXE。
+可选绘图：先安装 requirements-charts.txt，再运行 python run.py --charts。
+可选重新计时：python run.py --benchmark。它会在 results 中生成本机记录。
+默认不需要联网，不下载数据，也不调用 AI 服务。
+
+三、查看最终结果
+results/proposed/合并资产负债表.csv：104行最终合并报表。
+results/proposed/母公司资产负债表_片段.csv：31行独立母公司报表。
+results/proposed/merged_statements.csv：两张报表的统一输出，共135行。
+results/proposed/cell_trace.csv：两张报表全部540个输出单元格的溯源；其中416个合并报表单元格属于报告标注范围。
+results/proposed/合并判定日志.csv：4个相邻片段判断及理由。
+results/evaluation/metrics.json：基线、改进方法、边界消融的统一评估。
+results/report_consistency.json：50项报告一致性检查，本次全部 PASS。
+run.py 每次先从原始PDF重新生成预测，再评分和核对；失败返回非零退出码。
+
+四、与报告一致的数据
+来源：贵州茅台2024年年报，全册143页，提取58—61页，offset=0。
+5片段、137原始行（含2行表头）、548提取单元格。
+输出104行合并报表、31行母公司报表；空白不填零，真实重复项目保留。
+合并报表97个非空金额全部一致，111个空白金额保持空白，共176个空白单元格。
+416个标注单元格溯源一致，其中401个有独立坐标、15个为跨列占位。
+改进方法关系准确率4/4，留出关系2/2，错误范围行0/135。
+基线及消融关系准确率3/4，留出关系1/2，错误范围行31/135。
+两年共8个会计恒等式均通过。
+三种方法的 merged_statements.csv 与 cell_trace.csv 均与成员7历史结果字节一致。
+本次环境：Windows、Python 3.12.16、pdfplumber 0.11.9。
+
+五、来源和改动
+inputs：成员7包中保存的原始PDF、成员5提取代码、成员6合并和导出代码、参考标注。
+scripts/adapter.py：将真实PDF提取结果转换成合并模块输入；不读参考答案。
+scripts/baseline.py：采用成员8证据包的成员4基线，逻辑与成员7基线一致。
+scripts/check_results.py：只在预测生成后读取参考数据进行评分。
+scripts/run_evaluation.py：增加可选 --charts，核心运行不依赖 matplotlib。
+scripts/verify_report.py、run.py、Windows启动文件：此次新增整合与检查。
+historical_results：成员7历史结果，保留原始计时和图表，绝不代表本机新计时。
+evidence/member8：原核查证据，历史脚本保留原状，可能依赖原交接目录，非新的一键入口。
+evidence/GroupReport_EN.docx：本次核对依据的总报告原文。
+FILE_SHA256.json：交付文件哈希，供检查文件是否变化。
+
+六、报告边界
+报告中的原始耗时与旧环境有关，本次不承诺复现相同秒数。
+参考数据已做交叉核对，仍需报告所述人员最终签字；程序运行不能替代人工签字。
+仅在该年报的58—61页验证，不宣称适用于所有公司、所有版式或扫描PDF。
+原成员7说明中的“待独立核查”等状态属于历史交接说明，当前总报告记载已交叉核对但未签字冻结。

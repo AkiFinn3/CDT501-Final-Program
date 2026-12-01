@@ -1,0 +1,10 @@
+PDF: annual_report.pdf
+sha256: 5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30
+pdfplumber: 0.11.9
+片段 5 个，行 137，单元格 548（空 240，跨列合并占位 21，换行 3），警告 15 条
+  p058_t1: rows=4 header=True title=合并资产负债表 unit=元 scope=consolidated
+  p059_t1: rows=48 header=False title=None unit=None scope=None
+  p060_t1: rows=48 header=False title=None unit=None scope=None
+  p061_t1: rows=5 header=False title=None unit=None scope=None
+  p061_t2: rows=32 header=True title=母公司资产负债表 unit=元 scope=parent
+输出: /mnt/data/member7_work/Member7_Evaluation/results/extraction/extract_fragments.json, /mnt/data/member7_work/Member7_Evaluation/results/extraction/extract_cells.csv

@@ -1,0 +1,56 @@
+{
+  "source_sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+  "extractor": "pdfplumber",
+  "extractor_version": "0.11.10",
+  "output_totals": {
+    "fragments": 5,
+    "rows": 137,
+    "cells": 548,
+    "empty_cells": 240,
+    "merged_span_cells": 21,
+    "wrapped_text_cells": 3,
+    "warnings": 15
+  },
+  "A_provenance": {
+    "cells_in_reference": 416,
+    "cells_matched_text": 416,
+    "empty_cells_matched": 176,
+    "text_accuracy": 1.0,
+    "bbox_checked": 401,
+    "bbox_within_tol": 401,
+    "bbox_accuracy": 1.0,
+    "bbox_max_deviation_pt": 0.0,
+    "tolerance_pt": 0.5,
+    "cells_missing_from_output": 0,
+    "missing_examples": [],
+    "text_mismatch_examples": [],
+    "bbox_mismatch_examples": []
+  },
+  "B_row_counts": {
+    "reference_fragments": 5,
+    "output_fragments": 5,
+    "reference_rows": 137,
+    "output_rows": 137,
+    "row_count_diffs": [],
+    "all_row_counts_match": true
+  },
+  "C_no_reference_reads": {
+    "script": "extract_tables.py",
+    "reference_reads_found": [],
+    "suspicious_path_literals": [],
+    "pass": true
+  },
+  "D_coverage": {
+    "total_cells_extracted": 548,
+    "cells_covered_by_reference": 416,
+    "cells_not_cell_level_verified": 132,
+    "cells_per_fragment": {
+      "p058_t1": 16,
+      "p059_t1": 192,
+      "p060_t1": 192,
+      "p061_t1": 20,
+      "p061_t2": 128
+    },
+    "note": "单元格溯源.csv 只覆盖合并资产负债表（p058/p059/p060/p061_t1）；p061_t2 母公司表仅有行数级核对，需人工抽检或请成员3 补充标注"
+  }
+}

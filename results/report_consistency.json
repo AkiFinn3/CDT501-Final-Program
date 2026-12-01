@@ -1,0 +1,455 @@
+{
+  "passed": true,
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "pdfplumber": "0.11.9"
+  },
+  "checks": [
+    {
+      "check": "fragments",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "check": "rows",
+      "actual": 137,
+      "expected": 137,
+      "passed": true
+    },
+    {
+      "check": "cells",
+      "actual": 548,
+      "expected": 548,
+      "passed": true
+    },
+    {
+      "check": "source PDF SHA256",
+      "actual": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "expected": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+      "passed": true
+    },
+    {
+      "check": "baseline pair_accuracy",
+      "actual": {
+        "correct": 3,
+        "total": 4
+      },
+      "expected": {
+        "correct": 3,
+        "total": 4
+      },
+      "passed": true
+    },
+    {
+      "check": "baseline heldout_pair_accuracy",
+      "actual": {
+        "correct": 1,
+        "total": 2
+      },
+      "expected": {
+        "correct": 1,
+        "total": 2
+      },
+      "passed": true
+    },
+    {
+      "check": "baseline row_scope_accuracy",
+      "actual": {
+        "correct": 104,
+        "total": 135
+      },
+      "expected": {
+        "correct": 104,
+        "total": 135
+      },
+      "passed": true
+    },
+    {
+      "check": "baseline nonempty_amount_exact",
+      "actual": {
+        "correct": 97,
+        "total": 97
+      },
+      "expected": {
+        "correct": 97,
+        "total": 97
+      },
+      "passed": true
+    },
+    {
+      "check": "baseline blank_amount_preserved",
+      "actual": {
+        "correct": 111,
+        "total": 111
+      },
+      "expected": {
+        "correct": 111,
+        "total": 111
+      },
+      "passed": true
+    },
+    {
+      "check": "baseline reference_cell_source_completeness",
+      "actual": {
+        "correct": 416,
+        "total": 416
+      },
+      "expected": {
+        "correct": 416,
+        "total": 416
+      },
+      "passed": true
+    },
+    {
+      "check": "baseline reference_cell_rawtext_and_bbox",
+      "actual": {
+        "correct": 416,
+        "total": 416
+      },
+      "expected": {
+        "correct": 416,
+        "total": 416
+      },
+      "passed": true
+    },
+    {
+      "check": "baseline non_null_ref_bbox_accuracy",
+      "actual": {
+        "correct": 401,
+        "total": 401
+      },
+      "expected": {
+        "correct": 401,
+        "total": 401
+      },
+      "passed": true
+    },
+    {
+      "check": "baseline consolidated rows",
+      "actual": 135,
+      "expected": 135,
+      "passed": true
+    },
+    {
+      "check": "baseline intentional no bbox",
+      "actual": 15,
+      "expected": 15,
+      "passed": true
+    },
+    {
+      "check": "proposed pair_accuracy",
+      "actual": {
+        "correct": 4,
+        "total": 4
+      },
+      "expected": {
+        "correct": 4,
+        "total": 4
+      },
+      "passed": true
+    },
+    {
+      "check": "proposed heldout_pair_accuracy",
+      "actual": {
+        "correct": 2,
+        "total": 2
+      },
+      "expected": {
+        "correct": 2,
+        "total": 2
+      },
+      "passed": true
+    },
+    {
+      "check": "proposed row_scope_accuracy",
+      "actual": {
+        "correct": 135,
+        "total": 135
+      },
+      "expected": {
+        "correct": 135,
+        "total": 135
+      },
+      "passed": true
+    },
+    {
+      "check": "proposed nonempty_amount_exact",
+      "actual": {
+        "correct": 97,
+        "total": 97
+      },
+      "expected": {
+        "correct": 97,
+        "total": 97
+      },
+      "passed": true
+    },
+    {
+      "check": "proposed blank_amount_preserved",
+      "actual": {
+        "correct": 111,
+        "total": 111
+      },
+      "expected": {
+        "correct": 111,
+        "total": 111
+      },
+      "passed": true
+    },
+    {
+      "check": "proposed reference_cell_source_completeness",
+      "actual": {
+        "correct": 416,
+        "total": 416
+      },
+      "expected": {
+        "correct": 416,
+        "total": 416
+      },
+      "passed": true
+    },
+    {
+      "check": "proposed reference_cell_rawtext_and_bbox",
+      "actual": {
+        "correct": 416,
+        "total": 416
+      },
+      "expected": {
+        "correct": 416,
+        "total": 416
+      },
+      "passed": true
+    },
+    {
+      "check": "proposed non_null_ref_bbox_accuracy",
+      "actual": {
+        "correct": 401,
+        "total": 401
+      },
+      "expected": {
+        "correct": 401,
+        "total": 401
+      },
+      "passed": true
+    },
+    {
+      "check": "proposed consolidated rows",
+      "actual": 104,
+      "expected": 104,
+      "passed": true
+    },
+    {
+      "check": "proposed intentional no bbox",
+      "actual": 15,
+      "expected": 15,
+      "passed": true
+    },
+    {
+      "check": "ablation pair_accuracy",
+      "actual": {
+        "correct": 3,
+        "total": 4
+      },
+      "expected": {
+        "correct": 3,
+        "total": 4
+      },
+      "passed": true
+    },
+    {
+      "check": "ablation heldout_pair_accuracy",
+      "actual": {
+        "correct": 1,
+        "total": 2
+      },
+      "expected": {
+        "correct": 1,
+        "total": 2
+      },
+      "passed": true
+    },
+    {
+      "check": "ablation row_scope_accuracy",
+      "actual": {
+        "correct": 104,
+        "total": 135
+      },
+      "expected": {
+        "correct": 104,
+        "total": 135
+      },
+      "passed": true
+    },
+    {
+      "check": "ablation nonempty_amount_exact",
+      "actual": {
+        "correct": 97,
+        "total": 97
+      },
+      "expected": {
+        "correct": 97,
+        "total": 97
+      },
+      "passed": true
+    },
+    {
+      "check": "ablation blank_amount_preserved",
+      "actual": {
+        "correct": 111,
+        "total": 111
+      },
+      "expected": {
+        "correct": 111,
+        "total": 111
+      },
+      "passed": true
+    },
+    {
+      "check": "ablation reference_cell_source_completeness",
+      "actual": {
+        "correct": 416,
+        "total": 416
+      },
+      "expected": {
+        "correct": 416,
+        "total": 416
+      },
+      "passed": true
+    },
+    {
+      "check": "ablation reference_cell_rawtext_and_bbox",
+      "actual": {
+        "correct": 416,
+        "total": 416
+      },
+      "expected": {
+        "correct": 416,
+        "total": 416
+      },
+      "passed": true
+    },
+    {
+      "check": "ablation non_null_ref_bbox_accuracy",
+      "actual": {
+        "correct": 401,
+        "total": 401
+      },
+      "expected": {
+        "correct": 401,
+        "total": 401
+      },
+      "passed": true
+    },
+    {
+      "check": "ablation consolidated rows",
+      "actual": 135,
+      "expected": 135,
+      "passed": true
+    },
+    {
+      "check": "ablation intentional no bbox",
+      "actual": 15,
+      "expected": 15,
+      "passed": true
+    },
+    {
+      "check": "parent rows",
+      "actual": 31,
+      "expected": 31,
+      "passed": true
+    },
+    {
+      "check": "reference blank cells",
+      "actual": 176,
+      "expected": 176,
+      "passed": true
+    },
+    {
+      "check": "2024年12月31日 资产总计",
+      "actual": "298944579918.70",
+      "expected": "298944579918.70",
+      "passed": true
+    },
+    {
+      "check": "2024年12月31日 资产总计",
+      "actual": "298944579918.70",
+      "expected": "298944579918.70",
+      "passed": true
+    },
+    {
+      "check": "2024年12月31日 负债合计",
+      "actual": "56933264798.10",
+      "expected": "56933264798.10",
+      "passed": true
+    },
+    {
+      "check": "2024年12月31日 所有者权益（或股东权益）合计",
+      "actual": "242011315120.60",
+      "expected": "242011315120.60",
+      "passed": true
+    },
+    {
+      "check": "2023年12月31日 资产总计",
+      "actual": "272699660092.25",
+      "expected": "272699660092.25",
+      "passed": true
+    },
+    {
+      "check": "2023年12月31日 资产总计",
+      "actual": "272699660092.25",
+      "expected": "272699660092.25",
+      "passed": true
+    },
+    {
+      "check": "2023年12月31日 负债合计",
+      "actual": "49043190797.43",
+      "expected": "49043190797.43",
+      "passed": true
+    },
+    {
+      "check": "2023年12月31日 所有者权益（或股东权益）合计",
+      "actual": "223656469294.82",
+      "expected": "223656469294.82",
+      "passed": true
+    },
+    {
+      "check": "baseline historical byte match merged_statements.csv",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "baseline historical byte match cell_trace.csv",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "proposed historical byte match merged_statements.csv",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "proposed historical byte match cell_trace.csv",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "ablation historical byte match merged_statements.csv",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "ablation historical byte match cell_trace.csv",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    }
+  ],
+  "notes": "Historical timings are not current measurements. Reference cross-check is not human sign-off."
+}

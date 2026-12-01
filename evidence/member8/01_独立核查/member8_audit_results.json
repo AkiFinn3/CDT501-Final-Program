@@ -1,0 +1,86 @@
+{
+  "raw_rows_including_headers": 137,
+  "fragment_rows": {
+    "p058_t1": 4,
+    "p059_t1": 48,
+    "p060_t1": 48,
+    "p061_t1": 5,
+    "p061_t2": 32
+  },
+  "consolidated_reference_rows": 104,
+  "row_item_note_matches": {
+    "correct": 104,
+    "total": 104
+  },
+  "nonempty_amount_exact": {
+    "correct": 97,
+    "total": 97
+  },
+  "blank_amount_preserved": {
+    "correct": 111,
+    "total": 111
+  },
+  "trace_text_matches": {
+    "correct": 416,
+    "total": 416
+  },
+  "trace_bbox_present": 401,
+  "trace_bbox_intentionally_absent": 15,
+  "page61_parent_statement_title_found": true,
+  "pdf_text_layer_note": "3 long labels in the upper p.61 table are line-wrapped; exact full-string search in extracted text misses them, but visual inspection of p.61 confirms the wrapped labels.",
+  "baseline_actual_member4": {
+    "baseline_py_sha256": "abe0d5d247bff8f4725c9ac8ca0af2015f5fe04881251f9e41294d365170d84f",
+    "run": "4 merge decisions, 1 statement, 135 rows",
+    "evaluation": {
+      "pair_accuracy": "3/4 (75%)",
+      "heldout_pair_accuracy": "1/2 (50%)",
+      "false_merges": 1,
+      "wrong_scope_rows": "31/135",
+      "nonempty_amount_exact": "97/97",
+      "trace_cells": "416/416"
+    }
+  },
+  "proposed_member6": {
+    "pair_accuracy": "4/4 (100%)",
+    "heldout_pair_accuracy": "2/2 (100%)",
+    "false_merges": 0,
+    "wrong_scope_rows": "0/135",
+    "nonempty_amount_exact": "97/97",
+    "blank_amount_preserved": "111/111",
+    "trace_cells": "416/416",
+    "bbox": "401/401; 15 intentional no-bbox cells"
+  },
+  "ablation": {
+    "pair_accuracy": "3/4 (75%)",
+    "heldout_pair_accuracy": "1/2 (50%)",
+    "false_merges": 1,
+    "wrong_scope_rows": "31/135"
+  },
+  "ai_incidents": [
+    {
+      "case": "A",
+      "problem": "page offset error",
+      "initial": "7 fragments / 31 rows / 84 cells; wrong fragment IDs",
+      "cause": "offset=57 applied to full report; original page 58 maps to zero-based index 57",
+      "fix": "DEFAULT_PAGE_OFFSET=0 for full PDF; offset=57 only for 4-page excerpt",
+      "retest": "5 fragments / 137 rows"
+    },
+    {
+      "case": "B",
+      "problem": "unit parser selected company name",
+      "initial": "unit=贵州茅台酒股份有限公司 instead of 元",
+      "cause": "regex matched 编制单位 before 单位：元",
+      "fix": "negative lookbehind (?<!编制) before 单位",
+      "retest": "p058_t1 and p061_t2 show unit=元, currency=人民币"
+    },
+    {
+      "case": "C",
+      "problem": "anti-cheat check false positive",
+      "initial": "checker FAIL; 6 hits in docstring and marker constant though no reference file was read",
+      "cause": "checker scanned all string constants",
+      "fix": "AST check only I/O call path arguments; exclude docstrings and marker constants",
+      "retest": "legitimate script PASS; constructed open('单元格溯源.csv') correctly FAIL"
+    }
+  ],
+  "evidence_limitation": "Member5 package contains a detailed incident log with first-output descriptions, root causes, fixes and retest summaries, but does not contain the original terminal screenshots for the three incidents. Attach those original screenshots before final submission."
+}

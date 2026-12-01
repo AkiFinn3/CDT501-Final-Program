@@ -1,0 +1,47 @@
+{
+  "baseline_definition": "按页序直接拼接全部四列表格片段；不检查新报表标题、会计范围或续表证据。通过已有提取与导出模块保留来源信息。",
+  "implementation": "baseline.py (Chapter 4 sequential-concatenation implementation)",
+  "baseline_py_sha256": "abe0d5d247bff8f4725c9ac8ca0af2015f5fe04881251f9e41294d365170d84f",
+  "input_file": "PDF-derived raw_from_pdf.csv, with source_meta.json and annual_report.pdf",
+  "source_document": "贵州茅台2024年年度报告，第58–61页",
+  "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+  "raw_rows_including_headers": 137,
+  "recognized_header_rows_removed": 2,
+  "baseline_output_data_rows": 135,
+  "reference_rows": 104,
+  "extra_rows_vs_reference": 31,
+  "reference_rows_found": 104,
+  "reference_rows_missing": 0,
+  "nonempty_reference_amount_cells": 97,
+  "exact_amount_matches": 97,
+  "exact_amount_match_rate": 1.0,
+  "merge_relation_confusion_matrix": {
+    "TP": 3,
+    "FP": 1,
+    "FN": 0,
+    "TN": 0
+  },
+  "merge_relation_count": 4,
+  "merge_relation_correct": 3,
+  "merge_relation_accuracy": 0.75,
+  "merge_relation_precision": 0.75,
+  "merge_relation_recall": 1.0,
+  "false_merge_pairs": [
+    {
+      "左表格块": "p061_t1",
+      "右表格块": "p061_t2",
+      "核对依据": "第61页出现新标题母公司资产负债表，会计范围改变"
+    }
+  ],
+  "missing_reference_rows": [],
+  "row_level_trace_complete": true,
+  "row_level_trace_rows": 135,
+  "reference_cell_trace_matched": 416,
+  "reference_cell_trace_total": 416,
+  "reference_cell_bbox_matched": 401,
+  "reference_cell_bbox_total": 401,
+  "source_traceability_note": "baseline_concatenated.csv保存行级来源字段（页码、表格块、行号）；从baseline.py的statements.json经共同导出模块还可生成cell_trace.csv，用于416格的文字与坐标核对。后者不是这三个提交文件之一。",
+  "gold_reference_status": "成员3候选金标准；成员8独立复核尚待确认",
+  "scope_note": "结果仅针对贵州茅台2024年年报第58-61页、5个片段和4组相邻关系；不能声称其他公司或其他版式的泛化准确率。",
+  "evaluation_note": "本JSON评价过程独立读取候选金标准；baseline.py运行时不读取参考答案。"
+}

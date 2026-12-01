@@ -1,0 +1,85 @@
+{
+  "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+  "alternate_official_url": "https://www.moutai.com.cn/mtgf/articleFileDir/2025-04/08/8055b7bed7db41bdbc617f4c9b9ec591.pdf",
+  "download_date": "2026-11-18",
+  "source_sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+  "raw_rows": 137,
+  "reference_rows": 104,
+  "reference_preparation": "pdfplumber cell extraction followed by visual checking of source pages 58–61 and accounting-identity checks; independently recheck before using as a final gold standard",
+  "fragments": [
+    {
+      "fragment_id": "p058_t1",
+      "source_page": 58,
+      "table_number": 1,
+      "rows_including_header": 4,
+      "bbox": [
+        90.264,
+        704.26,
+        530.74,
+        761.736
+      ]
+    },
+    {
+      "fragment_id": "p059_t1",
+      "source_page": 59,
+      "table_number": 1,
+      "rows_including_header": 48,
+      "bbox": [
+        90.264,
+        76.56,
+        530.74,
+        766.416
+      ]
+    },
+    {
+      "fragment_id": "p060_t1",
+      "source_page": 60,
+      "table_number": 1,
+      "rows_including_header": 48,
+      "bbox": [
+        90.264,
+        76.56,
+        530.74,
+        766.416
+      ]
+    },
+    {
+      "fragment_id": "p061_t1",
+      "source_page": 61,
+      "table_number": 1,
+      "rows_including_header": 5,
+      "bbox": [
+        90.264,
+        76.56,
+        530.74,
+        189.38
+      ]
+    },
+    {
+      "fragment_id": "p061_t2",
+      "source_page": 61,
+      "table_number": 2,
+      "rows_including_header": 32,
+      "bbox": [
+        90.264,
+        299.09,
+        530.74,
+        758.976
+      ]
+    }
+  ],
+  "accounting_checks": {
+    "2024年12月31日": {
+      "资产总计": "298944579918.70",
+      "负债合计": "56933264798.10",
+      "权益合计": "242011315120.60",
+      "恒等式核对": true
+    },
+    "2023年12月31日": {
+      "资产总计": "272699660092.25",
+      "负债合计": "49043190797.43",
+      "权益合计": "223656469294.82",
+      "恒等式核对": true
+    }
+  }
+}

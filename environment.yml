@@ -1,0 +1,8 @@
+name: cdt501-final-program
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - pdfplumber==0.11.9

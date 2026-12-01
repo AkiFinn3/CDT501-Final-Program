@@ -1,0 +1,88 @@
+RUN C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\extract_tables.py --pdf C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\annual_report.pdf --pages 58-61 --out C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\extraction
+PDF: annual_report.pdf
+sha256: 5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30
+pdfplumber: 0.11.9
+片段 5 个，行 137，单元格 548（空 240，跨列合并占位 21，换行 3），警告 15 条
+  p058_t1: rows=4 header=True title=合并资产负债表 unit=元 scope=consolidated
+  p059_t1: rows=48 header=False title=None unit=None scope=None
+  p060_t1: rows=48 header=False title=None unit=None scope=None
+  p061_t1: rows=5 header=False title=None unit=None scope=None
+  p061_t2: rows=32 header=True title=母公司资产负债表 unit=元 scope=parent
+输出: C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\extraction\extract_fragments.json, C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\extraction\extract_cells.csv
+RUN C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\scripts\adapter.py --input C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\extraction\extract_fragments.json --output C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\extraction\raw_from_pdf.csv
+Converted 137 extracted rows; no reference table was accessed.
+RUN C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\scripts\baseline.py --fragments C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\extraction\raw_from_pdf.csv --meta C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\source_meta.json --pdf C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\annual_report.pdf --outdir C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\baseline --member6-code C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs
+Baseline: 4 merge predictions, 1 statement(s), 135 rows
+RUN C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\export_csv.py --statements C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\baseline\statements.json --pdf C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\annual_report.pdf --outdir C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\baseline
+导出完成：
+  S1 合并资产负债表：135行，单位=元，片段=p058_t1,p059_t1,p060_t1,p061_t1,p061_t2，复核=False
+  宽表 135 行，单元格来源 540 个，bbox 缺失 21 个
+  行级来源完整：True；跨范围串表：0
+  恒等式：S1:2024年12月31日=True；S1:2023年12月31日=True
+  保留的重复项目名：{'S1': {'流动资产：': 2, '货币资金': 2, '交易性金融资产': 2, '衍生金融资产': 2, '应收票据': 2, '应收账款': 2, '应收款项融资': 2, '预付款项': 2, '其他应收款': 2, '其中：应收利息': 2, '应收股利': 2, '存货': 2, '其中：数据资源': 4, '合同资产': 2, '持有待售资产': 2, '一年内到期的非流动资产': 2, '其他流动资产': 2, '流动资产合计': 2, '非流动资产：': 2, '债权投资': 2, '其他债权投资': 2, '长期应收款': 2, '长期股权投资': 2, '其他权益工具投资': 2, '其他非流动金融资产': 2, '投资性房地产': 2, '固定资产': 2, '在建工程': 2, '生产性生物资产': 2, '油气资产': 2, '使用权资产': 2, '其中：优先股': 2, '永续债': 2}}
+输出目录：C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\baseline
+RUN C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\merge_tables.py --fragments C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\extraction\raw_from_pdf.csv --meta C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\source_meta.json --pdf C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\annual_report.pdf --outdir C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\proposed
+片段关系判定：
+  p058_t1 → p059_t1: merge (C1_连续性成立)
+  p059_t1 → p060_t1: merge (C1_连续性成立)
+  p060_t1 → p061_t1: merge (C1_连续性成立)
+  p061_t1 → p061_t2: split (B1_新报表标题)
+
+报表：
+  S1 合并资产负债表 | 合并报表 | 104行 | 单位=元 | 片段=p058_t1,p059_t1,p060_t1,p061_t1
+  S2 母公司资产负债表 | 母公司报表 | 31行 | 单位=元 | 片段=p061_t2
+
+合并 3 组，分开 1 组，复核 0 组
+输出目录：C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\proposed
+RUN C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\export_csv.py --statements C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\proposed\statements.json --pdf C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\annual_report.pdf --outdir C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\proposed
+导出完成：
+  S1 合并资产负债表：104行，单位=元，片段=p058_t1,p059_t1,p060_t1,p061_t1，复核=False
+  S2 母公司资产负债表：31行，单位=元，片段=p061_t2，复核=False
+  宽表 135 行，单元格来源 540 个，bbox 缺失 21 个
+  行级来源完整：True；跨范围串表：0
+  恒等式：S1:2024年12月31日=True；S1:2023年12月31日=True；S2:2024年12月31日=None；S2:2023年12月31日=None
+  保留的重复项目名：{'S1': {'其中：数据资源': 3, '其中：优先股': 2, '永续债': 2}, 'S2': {}}
+输出目录：C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\proposed
+RUN C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\scripts\ablation_no_boundary.py --fragments C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\extraction\raw_from_pdf.csv --meta C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\source_meta.json --pdf C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\annual_report.pdf --outdir C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\ablation --member6-code C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs
+Ablation predictions: [('p058_t1', 'p059_t1', 'merge'), ('p059_t1', 'p060_t1', 'merge'), ('p060_t1', 'p061_t1', 'merge'), ('p061_t1', 'p061_t2', 'merge')]
+statements 1
+RUN C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\export_csv.py --statements C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\ablation\statements.json --pdf C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\annual_report.pdf --outdir C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\ablation
+导出完成：
+  S1 合并资产负债表：135行，单位=元，片段=p058_t1,p059_t1,p060_t1,p061_t1,p061_t2，复核=False
+  宽表 135 行，单元格来源 540 个，bbox 缺失 21 个
+  行级来源完整：True；跨范围串表：0
+  恒等式：S1:2024年12月31日=True；S1:2023年12月31日=True
+  保留的重复项目名：{'S1': {'流动资产：': 2, '货币资金': 2, '交易性金融资产': 2, '衍生金融资产': 2, '应收票据': 2, '应收账款': 2, '应收款项融资': 2, '预付款项': 2, '其他应收款': 2, '其中：应收利息': 2, '应收股利': 2, '存货': 2, '其中：数据资源': 4, '合同资产': 2, '持有待售资产': 2, '一年内到期的非流动资产': 2, '其他流动资产': 2, '流动资产合计': 2, '非流动资产：': 2, '债权投资': 2, '其他债权投资': 2, '长期应收款': 2, '长期股权投资': 2, '其他权益工具投资': 2, '其他非流动金融资产': 2, '投资性房地产': 2, '固定资产': 2, '在建工程': 2, '生产性生物资产': 2, '油气资产': 2, '使用权资产': 2, '其中：优先股': 2, '永续债': 2}}
+输出目录：C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\ablation
+RUN C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\dependencies\python\python.exe C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\scripts\check_results.py --gold-pairs C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\gold_pairs.csv --gold-table C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\gold_consolidated.csv --gold-trace C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\inputs\gold_trace.csv --raw-rows C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\extraction\raw_from_pdf.csv --baseline C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\baseline --proposed C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\proposed --ablation C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\ablation --out C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\evaluation
+
+ baseline
+pair_accuracy {'correct': 3, 'total': 4}
+heldout_pair_accuracy {'correct': 1, 'total': 2}
+row_scope_accuracy {'correct': 104, 'total': 135}
+nonempty_amount_exact {'correct': 97, 'total': 97}
+reference_cell_source_completeness {'correct': 416, 'total': 416}
+reference_cell_rawtext_and_bbox {'correct': 416, 'total': 416}
+false merges 1 contaminated rows 31
+
+ proposed
+pair_accuracy {'correct': 4, 'total': 4}
+heldout_pair_accuracy {'correct': 2, 'total': 2}
+row_scope_accuracy {'correct': 135, 'total': 135}
+nonempty_amount_exact {'correct': 97, 'total': 97}
+reference_cell_source_completeness {'correct': 416, 'total': 416}
+reference_cell_rawtext_and_bbox {'correct': 416, 'total': 416}
+false merges 0 contaminated rows 0
+
+ ablation
+pair_accuracy {'correct': 3, 'total': 4}
+heldout_pair_accuracy {'correct': 1, 'total': 2}
+row_scope_accuracy {'correct': 104, 'total': 135}
+nonempty_amount_exact {'correct': 97, 'total': 97}
+reference_cell_source_completeness {'correct': 416, 'total': 416}
+reference_cell_rawtext_and_bbox {'correct': 416, 'total': 416}
+false merges 1 contaminated rows 31
+
+All outputs: C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\evaluation
+Done. Evidence under C:\Users\23601\Documents\Codex\2026-12-02\ni\outputs\CDT501_Final_Program\results\evaluation
+Report consistency: PASS 50 checks

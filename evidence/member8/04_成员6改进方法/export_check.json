@@ -1,0 +1,100 @@
+{
+  "document_id": "MOUTAI_2024_AR",
+  "statement_count": 2,
+  "statements": [
+    {
+      "statement_id": "S1",
+      "name": "合并资产负债表",
+      "scope": "合并报表",
+      "rows": 104,
+      "unit": "元",
+      "currency": "人民币",
+      "unit_status": "explicit",
+      "unit_basis_page": 58,
+      "fragments": [
+        "p058_t1",
+        "p059_t1",
+        "p060_t1",
+        "p061_t1"
+      ],
+      "header_dropped": 0,
+      "needs_review": false,
+      "review_reasons": []
+    },
+    {
+      "statement_id": "S2",
+      "name": "母公司资产负债表",
+      "scope": "母公司报表",
+      "rows": 31,
+      "unit": "元",
+      "currency": "人民币",
+      "unit_status": "explicit",
+      "unit_basis_page": 61,
+      "fragments": [
+        "p061_t2"
+      ],
+      "header_dropped": 0,
+      "needs_review": false,
+      "review_reasons": []
+    }
+  ],
+  "row_count_total": 135,
+  "cell_count_total": 540,
+  "row_level_trace_complete": true,
+  "row_unit_status_counts": {
+    "explicit": 34,
+    "inherited": 101
+  },
+  "cell_bbox_available": 519,
+  "cell_bbox_missing": 21,
+  "cell_bbox_missing_by_fragment": {
+    "p058_t1": 3,
+    "p059_t1": 6,
+    "p060_t1": 6,
+    "p061_t2": 6
+  },
+  "scope_leak": [],
+  "repeated_item_names_retained": {
+    "S1": {
+      "其中：数据资源": 3,
+      "其中：优先股": 2,
+      "永续债": 2
+    },
+    "S2": {}
+  },
+  "accounting_identity": {
+    "S1:2024年12月31日": {
+      "资产总计": "298944579918.70",
+      "负债合计": "56933264798.10",
+      "权益合计": "242011315120.60",
+      "是否核对": true,
+      "恒等式核对": true,
+      "说明": "样本片段内三项齐全"
+    },
+    "S1:2023年12月31日": {
+      "资产总计": "272699660092.25",
+      "负债合计": "49043190797.43",
+      "权益合计": "223656469294.82",
+      "是否核对": true,
+      "恒等式核对": true,
+      "说明": "样本片段内三项齐全"
+    },
+    "S2:2024年12月31日": {
+      "资产总计": "",
+      "负债合计": "",
+      "权益合计": "",
+      "是否核对": false,
+      "恒等式核对": null,
+      "说明": "样本片段内缺少合计项，未参与核对（不判为失败）"
+    },
+    "S2:2023年12月31日": {
+      "资产总计": "",
+      "负债合计": "",
+      "权益合计": "",
+      "是否核对": false,
+      "恒等式核对": null,
+      "说明": "样本片段内缺少合计项，未参与核对（不判为失败）"
+    }
+  },
+  "identity_matches_source_record": true
+}
