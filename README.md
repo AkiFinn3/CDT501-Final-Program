@@ -17,13 +17,13 @@ No network access, no downloaded data and no AI service is used at run time.
 | What | Link |
 |---|---|
 | **Run the whole pipeline in a browser (Binder, JupyterLab)** | [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AkiFinn3/CDT501-Final-Program/HEAD?urlpath=%2Flab) |
-| **One-click notebook (Binder)** | https://mybinder.org/v2/gh/AkiFinn3/CDT501-Final-Program/HEAD?urlpath=%2Fdoc%2Ftree%2FCDT501_Online_Run.ipynb |
+| **One-click notebook (Binder)** | https://mybinder.org/v2/gh/AkiFinn3/CDT501-Final-Program/HEAD?urlpath=lab%2Ftree%2FCDT501_Online_Run.ipynb |
 | **Run in Google Colab** | https://colab.research.google.com/github/AkiFinn3/CDT501-Final-Program/blob/main/CDT501_Online_Run.ipynb |
 | **Automated run + downloadable outputs (GitHub Actions)** | https://github.com/AkiFinn3/CDT501-Final-Program/actions/workflows/run.yml |
 | **Latest CI result badge** | ![CI](https://github.com/AkiFinn3/CDT501-Final-Program/actions/workflows/run.yml/badge.svg) |
 
-In Binder, open `CDT501_Online_Run.ipynb` and run the single cell; it executes `run.py`
-and prints the measured metrics plus the 50 report-consistency checks.
+In Binder, open `CDT501_Online_Run.ipynb` and run the cells in order; they execute `run.py`
+and print the measured metrics plus the 50 report-consistency checks.
 On GitHub Actions, every push re-runs the pipeline and publishes `results/` as a downloadable artifact.
 
 ## Run it locally
