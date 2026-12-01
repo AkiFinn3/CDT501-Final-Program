@@ -22,8 +22,9 @@ No network access, no downloaded data and no AI service is used at run time.
 | **Automated run + downloadable outputs (GitHub Actions)** | https://github.com/AkiFinn3/CDT501-Final-Program/actions/workflows/run.yml |
 | **Latest CI result badge** | ![CI](https://github.com/AkiFinn3/CDT501-Final-Program/actions/workflows/run.yml/badge.svg) |
 
-In Binder, open `CDT501_Online_Run.ipynb` and run the cells in order; they execute `run.py`
-and print the measured metrics plus the 50 report-consistency checks.
+In Binder or Colab, open `CDT501_Online_Run.ipynb` and run the cells in order; the notebook locates the
+code (cloning it if needed, e.g. on Colab), executes `run.py` and prints the measured metrics plus the
+50 report-consistency checks. Verified on Binder: Python 3.11.18, pdfplumber 0.11.9, 50/50 checks PASS.
 On GitHub Actions, every push re-runs the pipeline and publishes `results/` as a downloadable artifact.
 
 ## Run it locally
